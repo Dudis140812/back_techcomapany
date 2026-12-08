@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrativo</title>
+    <link rel="stylesheet" href="../css/adm.css">
+</head>
+
+<body>
+    <div id="pai">
+        <header>
+            <h1>Painel Administrativo</h1>
+            <h2></h2>
+            <button id="inicio">
+                Home
+            </button>
+            <button id="openModal">
+               Adicionar usuario ➕
+            </button>
+            <button id="sair">Sair</button>
+        </header>
+
+
+        <dialog id="modal">
+            <div id="move_button">
+
+                <button id="closeModal">❌</button>
+            </div>
+                <form method="post" id="cad_user">
+                    <legend>Nome:</legend>
+                    <input type="text" id="nome" required placeholder="Digite o nome do usuario">
+                    <legend>Email:</legend>
+                    <input type="email" id="email" required placeholder="Digite o email do usuario">
+                    <legend>senha:</legend>
+                    <input type="password" id="senha" minlength="5" required placeholder="Digite a senha do usuario">
+                
+                    <legend>Endereço:</legend>
+                    <input type="text" id="endereco" required placeholder="Digite seu endereço">
+                        <legend>Nivel de acesso:</legend> 
+                        <input type="number" minlength="1" maxlength="1" id="nivel" required placeholder="Digite o nivel de acesso do usuario">  
+                    <button type="submit" id="confirmar">Confirmar</button>
+                </form>
+
+            
+        </dialog>
+
+        <h1>Usuários Cadastrados</h1>
+        <div id="vazia">
+        </div>
+
+        <fieldset>
+            <div id="controle_pedidos">
+                <h1>Pedidos Solicitados</h1>
+                </div>
+            <div id="show_pedido">
+
+            </div>
+            
+                
+        </fieldset>
+    </div>
+   <script src="../back_end/api.js"></script>
+    <script src="../scripts/adm.js"></script>
+</body>
+
+</html>

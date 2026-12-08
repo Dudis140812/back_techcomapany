@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* FUNDO */
+body {
+  background: linear-gradient(180deg, #eef1ff, #f4f7f9);
+}
+
+/* HEADER MODERNO */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 8%;
+  background: #0d1aa6;
+  color: white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  font-size: 1.5rem;
+  color: #eef1ff;
+}
+
+header h2 {
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+/* BOTÕES HEADER */
+#sair, #openModal, #inicio {
+  background: white;
+  color: #0d1aa6;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#sair:hover, #openModal:hover, #inicio:hover {
+  background: #0d1aa6;
+  color: white;
+  border: 1px solid white;
+}
+
+/* TÍTULOS */
+h1 {
+  margin: 30px 0 10px;
+  text-align: center;
+  color: #0d1aa6;
+}
+
+/* CONTAINER USUÁRIOS */
+#vazia {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* CARD USUÁRIO */
+.users {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  width: 260px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.users:hover {
+  transform: translateY(-5px);
+}
+
+/* PEDIDOS */
+#controle_pedidos {
+  text-align: center;
+  margin-top: 30px;
+}
+
+#show_pedido {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* CARD PEDIDO */
+.pedidos {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  width: 500px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.pedidos:hover {
+  transform: translateY(-5px);
+}
+
+/* MODAL */
+dialog {
+  border: none;
+  border-radius: 15px;
+  left: 45rem;
+  top: 15rem;
+  padding: 0;
+}
+
+dialog::backdrop {
+background-color: rgba(0, 0, 0, 0.575);
+}
+form {
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  background: #f4f7f9;
+  padding: 20px;
+  gap: 10px;
+}
+
+#move_button {
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px;
+}
+
+/* INPUTS */
+input, select {
+  height: 40px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #0d1aa6;
+}
+
+/* BOTÃO CONFIRMAR */
+#confirmar {
+  background: #0d1aa6;
+  color: white;
+  border: none;
+  height: 40px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+#confirmar:hover {
+  background: #09137a;
+}
+
+/* BOTÃO FECHAR */
+#closeModal, #closeModal2 {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+#logo {
+  width: 180px; 
+  height: auto;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+#editar_user, #excluir_user {
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+#editar_user:hover, #excluir_user:hover {
+  transition: 0.2s;
+  background-color: #09137a;
+
+}
